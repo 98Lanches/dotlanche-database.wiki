@@ -43,4 +43,5 @@
 ***
 # Diagrama Entidade-Relacionamento
 
-![TechChallenge-database](https://github.com/user-attachments/assets/60b2c390-73f0-4814-93d2-8d903d4b6946)
+![TechChallenge](https://github.com/user-attachments/assets/0e106ec6-58e3-4cfe-9915-0c22feeb2bbf)
+
