@@ -3,14 +3,8 @@
 ***
 # Modelo Entidade-Relacionamento
 
-### 1. Produto
-* Id: Identificador único do produto.
-* Name: Nome do produto.
-* Description: Descrição do produto.
-* Price: Preço do produto.
-* Categoria: Categoria do produto.
-
-### 2. Combo
+### 1. Combo
+* Id: Identificador único do combo.
 * Lanche (nullable): Produto que é o lanche.
 * Acompanhamento (nullable): Produto que é o acompanhamento.
 * Bebida (nullable): Produto que é a bebida.
@@ -20,7 +14,7 @@
 > Combo possui vários Produtos. (1-N)
 > Combo pertence a um Pedido. (N-1)
 
-### 3. Pedido
+### 2. Pedido
 * Id: Identificador único do pedido.
 * CreatedAt: Data e hora em que o pedido foi criado.
 * TotalPrice: Preço total do pedido.
@@ -34,7 +28,7 @@
 > Pedido possui vários Combos. (1-N)
 > Pedido possui vários Pagamentos (1-N)
 
-### 4. Pagamento
+### 3. Pagamento
 * Id: Identificador único do pagamento.
 * IsAccepted: Booleano indicando se o pagamento foi aceito.
 * RegisteredAt: Data e hora em que o pagamento foi registrado.
