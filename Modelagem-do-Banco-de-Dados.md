@@ -33,6 +33,12 @@
 * IsAccepted: Booleano indicando se o pagamento foi aceito.
 * RegisteredAt: Data e hora em que o pagamento foi registrado.
 
+### 4. Produto
+* Id: Identificador único do pagamento.
+* Nome: Nome do produto.
+* Description: Breve descrição do produto.
+* Price: Preço do produto.
+* Categoria: Nome da categoria que o produto pertence. 
 
 ***
 # Diagrama Entidade-Relacionamento
