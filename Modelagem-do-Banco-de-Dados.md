@@ -26,7 +26,7 @@
 * Pagamentos: Array de Pagamento
 
 > Pedido possui vários Combos. (1-N)
-> Pedido possui vários Pagamentos (1-N)
+> Pedido possui vários Pagamentos (1-N)¹
 
 ### 3. Pagamento
 * Id: Identificador único do pagamento.
@@ -39,7 +39,9 @@
 * Description: Breve descrição do produto.
 * Price: Preço do produto.
 * Categoria: Nome da categoria que o produto pertence. 
+> Um Combo contém um Produto de cada categoria (1-N).
 
+¹ No caso de falha no pagamento, um novo pagamento é gerado para o mesmo pedido.
 ***
 # Diagrama Entidade-Relacionamento
 
